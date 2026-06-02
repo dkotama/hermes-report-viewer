@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Test cache
+.pytest_cache/
+
+# Runtime data
+data/
+*.db
+*.sqlite3
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Claude local settings (contains personal paths/tokens)
+.claude/settings.local.json
+
+# Memory files (contain personal IPs, hostnames, tokens)
+.memory/
